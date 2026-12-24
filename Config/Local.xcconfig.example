@@ -1,0 +1,11 @@
+// Copy to Local.xcconfig and fill in, or run Scripts/configure.sh.
+// Then run xcodegen.
+
+// Your team ID, ten characters. To find it:
+//   defaults read com.apple.dt.Xcode IDEProvisioningTeamByIdentifier
+DEVELOPMENT_TEAM = ABCDE12345
+
+// Bundle IDs must not be registered to another team, so make them your own.
+// Changing them later means the apps lose their settings and permissions.
+APP_BUNDLE_ID = com.example.abcde12345.macpuppet
+HELPER_BUNDLE_ID = com.example.abcde12345.macpuppethelper

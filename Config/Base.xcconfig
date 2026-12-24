@@ -1,0 +1,9 @@
+// Signing and bundle IDs for both apps. Put your own values in Local.xcconfig
+// (not committed): run Scripts/configure.sh, or copy Local.xcconfig.example.
+
+// Placeholders, enough for an unsigned build.
+DEVELOPMENT_TEAM =
+APP_BUNDLE_ID = com.example.macpuppet
+HELPER_BUNDLE_ID = com.example.macpuppethelper
+
+#include? "Local.xcconfig"
